@@ -1,0 +1,23 @@
+{
+    "books": [
+        {
+            "book_id": 101,
+            "title": "python programming",
+            "author": "guido van rossum",
+            "is_available": true
+        },
+        {
+            "book_id": 102,
+            "title": "data structure",
+            "author": "tejasvi",
+            "is_available": true
+        }
+    ],
+    "members": [
+        {
+            "member_id": 43,
+            "name": "MOKSH",
+            "issued_books": []
+        }
+    ]
+}
